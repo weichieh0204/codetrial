@@ -21,5 +21,7 @@
   "review_fingerprint": "83854b2f46e42a7a4455f7ddf121a61b0a7ab6e026eb90847684444b1b844615",
   "schema_version": 1,
   "change_id": "I936e58647319a45e3e9c7833689273d89561b3c3",
-  "workbench_started": true
+  "workbench_started": true,
+  "signature": "-----BEGIN SSH SIGNATURE-----\r\nU1NIU0lHAAAAAQAAAZcAAAAHc3NoLXJzYQAAAAMBAAEAAAGBAKkfKSkU9qb/YEvLmFSFnR\r\nO5JVr9fc8nZUpBMF8XhF5eu4D5ugicx42a6wIuRlueI3zjNVCLWnzNpigz3MqiVamkfSoh\r\nlmryWfZ4zHawacR8UEVkFWVrNqSSmVUecWfn33GRt255E/rLRQjCC8MogoxuQCRYpvgEJV\r\nQTn34zAwo1A153rUlnQO08eFxaDrDpsJt//h4jf9duu+V7DFvu5h7bKxRddGdb0wOPmYDJ\r\n1FD8+kDYMFiF6tHEBQ7+CCJHUi+HksQv8i8hO6lunMHUjagjbifK3Iq8HaFXFi56QCHscJ\r\nyuE2sBwveknWKpfr+hPUC70t4d4Sp8zlKwQdq+pg4OXa5O+SwloOnBPGcyPCS/sFZY8JSP\r\nmuJMLdkyHImcuTxhKpjb1H2PJomIuJkvVl8v+t9fdxcCGJRBLAbrUrYRwzH6ZEeY7lw9Lx\r\nHDC4sx+mGeWcijejF1omzQdTh2I3QG5PjZPzh+BLq8BudQi1E/mZdiE80MrjXHQfHsASAe\r\nRQAAABBjb2RldHJpYWwtcmV2aWV3AAAAAAAAAAZzaGE1MTIAAAGUAAAADHJzYS1zaGEyLT\r\nUxMgAAAYCX3qVAPFH39finSjb0FPThJZxC30a4E9PoYvuYrMmM/sIDyHxrs2mutuB1+yvE\r\nTlnxP5mtb7OKkuZ9WUaelf4sSVGNQuv/SgQBZhNjMiJy7Uqzr2gxqT+ywUtuopBYcVrJ+8\r\n4emBEuzVxM6TijEuozDnFmG3QbBqQfFEUc4+G2pdUxKgTiuPfITtbM+7HJ1JMUUmjjHOoS\r\n7r7Hx5vGk1L38WAoaIeNtyYO9aKjbuGyLQ8G8Kuy3ervYN8pOtUa6397Okw5me9E+bHiOq\r\nHepmxYh8oepZ3l041j4QILZ5TI4cro09i3sbaIZWiQBpZngvqNTCTK7o5u8nRxSSPrqFR8\r\nDMcuYGcUKRkCexEqbDb3PDB4h9s7lZTSKfV/ce1f6a3GOHRiXpA/96l0pOVDj72X9xC3Dc\r\nZmGUzLx/c5TdLqKERlydTtPIh5uv4ayLni8GqVyqgeZpugiZA16m/gdKijn+/zqI4nGoKy\r\nKc+nAXAXXZLxlbmHL39/EyfattcSuHw=\r\n-----END SSH SIGNATURE-----\r\n",
+  "key_fingerprint": "SHA256:aZ7at6O2cSinVkUSTZRdu5SRFEfLp3nNYfMKPny/MtI"
 }
